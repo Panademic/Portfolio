@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Shubham Bhardwaj — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+<div class="blob blob1"></div>
+<div class="blob blob2"></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">SB<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button onclick="openHireModal()" class="btn btn-primary" style="padding:.5rem 1.1rem;font-size:.82rem;">Hire Me</button>
+</nav>
+
+<!-- HIRE ME MODAL -->
+<div class="modal-overlay" id="hireModal" onclick="closeHireModal(event)">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+    <button class="modal-close" onclick="closeModal()" aria-label="Close">✕</button>
+
+    <div class="modal-badge">Available for Opportunities</div>
+
+    <h2 class="modal-title" id="modalTitle">Let's Build Something Together</h2>
+
+    <p class="modal-subtitle">
+      I'm actively seeking
+      <strong style="color:var(--text)">internship and full-time roles</strong>
+      in full-stack or AI development. If you're looking for a motivated developer
+      who ships real products, I'd love to connect.
+    </p>
+
+    <div class="modal-divider"></div>
+
+    <a href="mailto:shubhambhardwajwppe@gmail.com" class="modal-contact-row">
+      <div class="modal-contact-icon">✉</div>
+      <div class="modal-contact-info">
+        <div class="modal-contact-label">Email</div>
+        <div class="modal-contact-value">shubhambhardwajwppe@gmail.com</div>
+      </div>
+      <span class="modal-arrow">↗</span>
+    </a>
+
+    <a href="tel:+918130068567" class="modal-contact-row">
+      <div class="modal-contact-icon">📞</div>
+      <div class="modal-contact-info">
+        <div class="modal-contact-label">Phone</div>
+        <div class="modal-contact-value">+91 81300 68567</div>
+      </div>
+      <span class="modal-arrow">↗</span>
+    </a>
+
+    <div class="modal-social-row">
+      <a href="https://www.linkedin.com/in/shubham-bhardwaj-a77b73395" target="_blank" class="modal-social-btn">in&nbsp;LinkedIn</a>
+      <a href="https://github.com/Panademic" target="_blank" class="modal-social-btn">⌥&nbsp;GitHub</a>
+    </div>
+
+    <a href="mailto:shubhambhardwajwppe@gmail.com" class="modal-cta">
+      Send Me an Email →
+    </a>
+
+  </div>
+</div>
+
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid">
+    <div>
+      <p class="hero-eyebrow">// available for opportunities</p>
+      <h1 class="hero-name">Shubham<br>Bhardwaj</h1>
+      <p class="hero-role"><span id="typewriter"></span><span class="cursor"></span></p>
+      <p class="hero-summary">Computer Science undergraduate building <strong style="color:var(--text)">AI-powered full-stack applications</strong> with the MERN stack. 350+ DSA problems solved. Passionate about clean architecture and production-ready software.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-bar">
+        <span class="dot dot-r"></span>
+        <span class="dot dot-y"></span>
+        <span class="dot dot-g"></span>
+        <span style="margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--muted)">shubham@portfolio ~ </span>
+      </div>
+      <div class="terminal-body">
+        <div class="t-line"><span class="t-prompt">❯</span><span class="t-cmd"> cat profile.json</span></div>
+        <div class="t-out t-green">{</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"name"</span>: <span class="t-yellow">"Shubham Bhardwaj"</span>,</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"role"</span>: <span class="t-yellow">"Full-Stack &amp; AI Developer"</span>,</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"university"</span>: <span class="t-yellow">"UIET Kurukshetra"</span>,</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"batch"</span>: <span class="t-yellow">"2022–2026"</span>,</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"cgpa"</span>: <span style="color:#4ADE80">"7.2 / 10"</span>,</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"dsa_problems"</span>: <span style="color:#4ADE80">350</span>,</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"stack"</span>: [<span class="t-yellow">"MERN"</span>, <span class="t-yellow">"Next.js"</span>, <span class="t-yellow">"GenAI"</span>],</div>
+        <div class="t-out">&nbsp; <span class="t-blue">"status"</span>: <span class="t-green">"open_to_work"</span></div>
+        <div class="t-out t-green">}</div>
+        <br>
+        <div class="t-line"><span class="t-prompt">❯</span><span class="t-cmd"> <span class="cursor" style="animation:blink 1s step-end infinite"></span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <p class="section-label reveal">01 // about</p>
+    <h2 class="section-title reveal">Who I Am</h2>
+    <div class="section-line reveal"></div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I'm a <strong>Computer Science undergraduate</strong> at UIET Kurukshetra (2022–2026), passionate about turning ideas into real, working software that people actually use.</p>
+        <p>My focus is on the <strong>MERN stack</strong> — building scalable REST APIs, integrating modern authentication, and connecting AI capabilities like <strong>Google Gemini</strong> into full-stack products. I care deeply about system design, clean architecture, and writing code that scales.</p>
+        <p>Outside of building, I constantly sharpen my problem-solving by tackling DSA challenges — <strong>350+ problems</strong> across LeetCode and GeeksforGeeks. I believe strong fundamentals are what separate good developers from great ones.</p>
+      </div>
+      <div>
+        <div class="stats-grid reveal">
+          <div class="stat-card">
+            <span class="stat-num">350+</span>
+            <span class="stat-label">DSA Problems</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">3</span>
+            <span class="stat-label">Live Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">7.2</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num">Top 10</span>
+            <span class="stat-label">Hackathon Rank</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <p class="section-label reveal">02 // skills</p>
+    <h2 class="section-title reveal">Technical Toolkit</h2>
+    <div class="section-line reveal"></div>
+    <div class="skills-grid">
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">⚡ Frontend</div>
+        <div class="chip-group">
+          <span class="chip">React.js</span>
+          <span class="chip">Next.js</span>
+          <span class="chip">Tailwind CSS</span>
+          <span class="chip">TypeScript</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">🛠 Backend</div>
+        <div class="chip-group">
+          <span class="chip">Node.js</span>
+          <span class="chip">Express.js</span>
+          <span class="chip">REST APIs</span>
+          <span class="chip">JWT Auth</span>
+          <span class="chip">Socket.io</span>
+          <span class="chip">MVC Architecture</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">🗄 Database</div>
+        <div class="chip-group">
+          <span class="chip">MongoDB</span>
+          <span class="chip">MySQL</span>
+          <span class="chip">Appwrite</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">🧠 Languages</div>
+        <div class="chip-group">
+          <span class="chip">JavaScript</span>
+          <span class="chip">C++</span>
+          <span class="chip">Python</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">🤖 AI & APIs</div>
+        <div class="chip-group">
+          <span class="chip">Google Gemini API</span>
+          <span class="chip">Google Maps API</span>
+          <span class="chip">Multer</span>
+        </div>
+      </div>
+
+      <div class="skill-group reveal">
+        <div class="skill-group-title">🔧 Tools & DevOps</div>
+        <div class="chip-group">
+          <span class="chip">Git</span>
+          <span class="chip">GitHub</span>
+          <span class="chip">Vercel</span>
+          <span class="chip">Render</span>
+          <span class="chip">ShadCN</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <p class="section-label reveal">03 // projects</p>
+    <h2 class="section-title reveal">Things I've Built</h2>
+    <div class="section-line reveal"></div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT 01</div>
+        <div class="project-name">AI Interview Planner</div>
+        <div class="project-desc">A GenAI-powered full-stack interview prep platform that generates personalised study plans and interview questions based on your uploaded resume and target role.</div>
+        <ul class="project-highlights">
+          <li>Integrated Google Gemini 2.0 Flash to generate dynamic, personalized interview plans</li>
+          <li>Resume/document upload via Multer — AI parses files to tailor its output</li>
+          <li>JWT-secured REST APIs with full auth flow (register, login, protected routes)</li>
+          <li>Production-level MVC architecture with clean separation of concerns</li>
+        </ul>
+        <div class="project-stack">
+          <span class="stack-tag">React.js</span>
+          <span class="stack-tag">Node.js</span>
+          <span class="stack-tag">Express</span>
+          <span class="stack-tag">MongoDB</span>
+          <span class="stack-tag">Gemini API</span>
+          <span class="stack-tag">JWT</span>
+          <span class="stack-tag">Multer</span>
+        </div>
+        <div class="project-links">
+          <a href="https://interview-ai-yt-main-two.vercel.app" target="_blank" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/Panademic/interview-ai-yt-main" target="_blank" class="project-link">⌥ GitHub</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT 02</div>
+        <div class="project-name">Uber Clone — Real-Time Ride Booking</div>
+        <div class="project-desc">A production-grade ride booking system with live location tracking, interactive maps, dynamic fare calculation, and role-based dashboards for riders and drivers.</div>
+        <ul class="project-highlights">
+          <li>Socket.io bi-directional live location updates between driver and rider</li>
+          <li>Google Maps API for route rendering, ETA estimation & fare calculation</li>
+          <li>Role-based access control with separate rider and captain dashboards</li>
+          <li>JWT auth with token blacklisting on logout for secure stateless access</li>
+        </ul>
+        <div class="project-stack">
+          <span class="stack-tag">React.js</span>
+          <span class="stack-tag">Node.js</span>
+          <span class="stack-tag">Express</span>
+          <span class="stack-tag">MongoDB</span>
+          <span class="stack-tag">Socket.io</span>
+          <span class="stack-tag">Google Maps API</span>
+          <span class="stack-tag">JWT</span>
+        </div>
+        <div class="project-links">
+          <a href="https://uber-clone-main-sigma.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/Panademic/uber-clone-main" target="_blank" class="project-link">⌥ GitHub</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT 03</div>
+        <div class="project-name">StoreIt — Google Drive Clone</div>
+        <div class="project-desc">A full-featured cloud storage app with file upload, download, rename, delete, and share — built with a modern Next.js + TypeScript stack and Appwrite as the BaaS layer.</div>
+        <ul class="project-highlights">
+          <li>Secure auth (signup, login, logout) via Appwrite</li>
+          <li>Full file management with responsive UI using TailwindCSS</li>
+          <li>Dynamic dashboard with React 19 & ShadCN showing storage stats</li>
+          <li>Global search and sorting powered by Next.js & TypeScript</li>
+        </ul>
+        <div class="project-stack">
+          <span class="stack-tag">Next.js</span>
+          <span class="stack-tag">React.js</span>
+          <span class="stack-tag">TypeScript</span>
+          <span class="stack-tag">Appwrite</span>
+          <span class="stack-tag">ShadCN</span>
+          <span class="stack-tag">Tailwind CSS</span>
+        </div>
+        <div class="project-links">
+          <a href="https://google-drive-clone-store-it.vercel.app/" target="_blank" class="project-link">↗ Live Demo</a>
+          <a href="https://github.com/Panademic/GoogleDriveClone-StoreIt-main" target="_blank" class="project-link">⌥ GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <p class="section-label reveal">04 // education</p>
+    <h2 class="section-title reveal">Academic Background</h2>
+    <div class="section-line reveal"></div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start" class="edu-wrap">
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-degree">B.Tech — Computer Science & Engineering</div>
+          <div class="edu-school">UIET, Kurukshetra University</div>
+          <div class="edu-meta">
+            <span>📅 2022 – 2026</span>
+            <span>📊 7.2 CGPA (7 sems)</span>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-degree">Class XII (CBSE)</div>
+          <div class="edu-school">Vidya Niketan School, Faridabad</div>
+          <div class="edu-meta">
+            <span>📅 2021</span>
+            <span>📊 86.8%</span>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-degree">Class X (CBSE)</div>
+          <div class="edu-school">Vidya Niketan School, Faridabad</div>
+          <div class="edu-meta">
+            <span>📅 2019</span>
+            <span>📊 91.8%</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <p class="section-label reveal" style="margin-bottom:.6rem">// achievements</p>
+        <div class="achievements-grid" style="grid-template-columns:1fr">
+          <div class="ach-card reveal">
+            <div class="ach-icon">🏆</div>
+            <div class="ach-text"><strong>Top 10 — Kavach'23 Hackathon</strong>Ranked in the top 10 teams at the intra-college hackathon.</div>
+          </div>
+          <div class="ach-card reveal">
+            <div class="ach-icon">🎯</div>
+            <div class="ach-text"><strong>Smart India Hackathon (SIH'23)</strong>Selected at college level for innovative problem-solving approach.</div>
+          </div>
+          <div class="ach-card reveal">
+            <div class="ach-icon">💡</div>
+            <div class="ach-text"><strong>350+ DSA Problems Solved</strong>Consistent practice on LeetCode, GeeksforGeeks, and other platforms.</div>
+          </div>
+          <div class="ach-card reveal">
+            <div class="ach-icon">🚀</div>
+            <div class="ach-text"><strong>Multiple Deployed Full-Stack Apps</strong>Real-world production deployments on Vercel and Render.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="contact-inner">
+      <p class="section-label reveal" style="text-align:center">05 // contact</p>
+      <h2 class="section-title reveal" style="text-align:center">Let's Work Together</h2>
+      <div class="section-line reveal" style="margin:0 auto 2rem"></div>
+      <p class="contact-subtitle reveal">I'm actively looking for internship and full-time opportunities. Whether it's a project collaboration, a job opportunity, or just a conversation about tech — my inbox is open.</p>
+      <a href="mailto:shubhambhardwajwppe@gmail.com" class="contact-email reveal">shubhambhardwajwppe@gmail.com</a>
+      <div class="contact-links reveal">
+        <a href="mailto:shubhambhardwajwppe@gmail.com" class="contact-link">✉ Email</a>
+        <a href="https://www.linkedin.com/in/shubham-bhardwaj-a77b73395" target="_blank" class="contact-link">in LinkedIn</a>
+        <a href="https://github.com/Panademic" target="_blank" class="contact-link">⌥ GitHub</a>
+        <a href="tel:+918130068567" class="contact-link">📞 +91 81300 68567</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span style="color:var(--accent)">{'>'}</span> Designed & built by Shubham Bhardwaj &nbsp;·&nbsp; 2026
+</footer>
+<script src="index.js"></script>
+</body>
+</html>
